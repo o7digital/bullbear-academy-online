@@ -1,6 +1,6 @@
 # Bull & Bear Academy · Campus IA
 
-Campus autonome de démonstration en espagnol du Mexique, livré dans le projet privé `o7digital/bullbear-academy-online`.
+Campus autonome de démonstration en espagnol du Mexique, livré dans le projet public `o7digital/bullbear-academy-online`.
 
 ## Développement local
 
@@ -16,6 +16,6 @@ Ouvrir http://127.0.0.1:4174/campus/ dans Firefox. Pour revenir au scénario ini
 
 ## Déploiement
 
-Le site statique est servi depuis `public/`, sur le projet Vercel `bullbear-academy-online`, branche `main`. L’adresse permanente est https://bullbear-academy-online.vercel.app/.
+Le site statique est servi depuis `public/`, sur le projet Vercel `bullbear-academy-online`, branche `main`. L’adresse permanente, accessible sans compte Vercel, est https://bullbear-academy-online.vercel.app/.
 
 La démo utilise des données fictives et le stockage local du navigateur. Les liens vers le catalogue et le Trading Club renvoient vers le site Academy fourni dans l’archive.

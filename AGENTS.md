@@ -4,4 +4,4 @@
 - Verify the Git remote and linked Vercel project before any push or deployment. Do not modify other Bull & Bear repositories or projects.
 - Use Node.js 22. Run `node --check public/campus/campus.js` and `node --test tests/campus.test.mjs` before delivery. The website is static and publishes `public/`.
 - Commit only the task files, push `main`, deploy using Vercel CLI, and verify the permanent URL and `/campus/`. Open the website explicitly in Firefox.
-- Keep the repository private and preserve the existing Vercel access protection for this demo.
+- Keep the GitHub repository public and ensure the permanent production URL is shareable without Vercel authentication. Keep generated preview URLs protected.
