@@ -9,10 +9,10 @@ Avec Node.js 22 et Python 3 :
 ```sh
 node --check public/campus/campus.js
 node --test tests/campus.test.mjs
-python3 -m http.server 4173 --bind 127.0.0.1 --directory public
+python3 -m http.server 4174 --bind 127.0.0.1 --directory public
 ```
 
-Ouvrir http://127.0.0.1:4173/campus/ dans Firefox. Pour revenir au scénario initial (Sofía Vega, 40 %), utiliser **Reiniciar demo**.
+Ouvrir http://127.0.0.1:4174/campus/ dans Firefox. Pour revenir au scénario initial (Sofía Vega, 40 %), utiliser **Reiniciar demo**.
 
 ## Déploiement
 
